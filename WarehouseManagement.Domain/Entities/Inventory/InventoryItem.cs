@@ -73,7 +73,6 @@ public class InventoryItem
         Quantity -= quantity;
     }
 
-
     // Computed Property
     public bool IsLowStock => Quantity <= LowStockThreshold;
 }
