@@ -6,16 +6,10 @@ using WarehouseManagement.Domain.Interfaces;
 
 namespace WarehouseManagement.Application.Features.Product.GetById;
 
-public class GetProductByIdHandler : IRequestHandler<GetProductByIdQuery, ProductDto>
+public class GetProductByIdHandler(IProductRepository productRepository) : IRequestHandler<GetProductByIdQuery, ProductDto>
 {
     // 1. Create private readonly field for IProductRepository
-    private readonly IProductRepository _productRepository;
-
-    // 2. Inject IProductRepository into the constructor
-    public GetProductByIdHandler(IProductRepository productRepository)
-    {
-        _productRepository = productRepository;
-    }
+    private readonly IProductRepository _productRepository = productRepository;
 
     public async Task<ProductDto> Handle(GetProductByIdQuery query, CancellationToken ct)
     {
