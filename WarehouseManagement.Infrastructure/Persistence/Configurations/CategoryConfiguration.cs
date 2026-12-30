@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using WarehouseManagement.Domain.Entities;
+using WarehouseManagement.Domain.Entities.Catalog;
 
 namespace WarehouseManagement.Infrastructure.Persistence.Configurations;
 
@@ -11,12 +11,12 @@ public class CategoryConfiguration : IEntityTypeConfiguration<Category>
     {
         // Table Name
         builder.ToTable("Category");
-        
+
         // Primary key is Id
         builder.HasKey(c => c.Id);
         builder.Property(c => c.Id)
             .UseIdentityColumn(); // Unique Identity (1 ,1)
-        
+
         // PublicId
         builder.HasIndex(c => c.PublicId)
             .IsUnique();
@@ -25,7 +25,7 @@ public class CategoryConfiguration : IEntityTypeConfiguration<Category>
             .IsRequired()
             .HasMaxLength(50)
             .IsUnicode(false);
-        
+
         // Name
         builder.Property(c => c.Name)
             .IsRequired()

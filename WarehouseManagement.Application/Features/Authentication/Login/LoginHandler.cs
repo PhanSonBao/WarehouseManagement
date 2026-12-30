@@ -1,5 +1,6 @@
 using WarehouseManagement.Domain.Interfaces;
 using MediatR;
+using WarehouseManagement.Application.Common.Interfaces;
 
 namespace WarehouseManagement.Application.Features.Authentication.Login;
 

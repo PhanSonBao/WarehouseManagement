@@ -1,6 +1,6 @@
 using WarehouseManagement.Domain.Exceptions;
 
-namespace WarehouseManagement.Domain.Entities;
+namespace WarehouseManagement.Domain.Entities.Catalog;
 
 public class Brand
 {
@@ -12,10 +12,10 @@ public class Brand
     #region Foreign Keys
     public ICollection<Product>? Products { get; private set; } = new List<Product>();
     #endregion
-    
+
     // Constructor
     private Brand() { }
-    
+
     // Factory method
     public Brand CreateBrand(string name)
     {
@@ -23,7 +23,7 @@ public class Brand
         {
             throw new DomainException("Brand name cannot be null.");
         }
-        
+
         return new Brand
         {
             BrandId = Guid.NewGuid().ToString(),

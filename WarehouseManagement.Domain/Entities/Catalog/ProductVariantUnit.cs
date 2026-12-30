@@ -1,4 +1,4 @@
-namespace WarehouseManagement.Domain.Entities;
+namespace WarehouseManagement.Domain.Entities.Catalog;
 
 public class ProductVariantUnit
 {
@@ -9,12 +9,12 @@ public class ProductVariantUnit
     public string UnitId { get; private set; }
 
     #endregion
-    
+
     #region Foreign keys
     public ProductVariant ProductVariant { get; private set; }
     public Unit Unit { get; private set; }
     #endregion
-    
+
     // Constructor
     private ProductVariantUnit() {}
 }

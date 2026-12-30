@@ -1,4 +1,4 @@
-using WarehouseManagement.Domain.Entities;
+using WarehouseManagement.Domain.Entities.Catalog;
 
 namespace WarehouseManagement.Domain.Interfaces;
 

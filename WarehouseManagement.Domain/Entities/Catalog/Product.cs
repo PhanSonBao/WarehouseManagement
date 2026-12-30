@@ -1,3 +1,4 @@
+using WarehouseManagement.Domain.Entities.Catalog;
 using WarehouseManagement.Domain.Exceptions;
 
 namespace WarehouseManagement.Domain.Entities;

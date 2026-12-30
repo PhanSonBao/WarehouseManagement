@@ -1,6 +1,6 @@
 using WarehouseManagement.Domain.Exceptions;
 
-namespace WarehouseManagement.Domain.Entities;
+namespace WarehouseManagement.Domain.Entities.Catalog;
 
 public class Category
 {

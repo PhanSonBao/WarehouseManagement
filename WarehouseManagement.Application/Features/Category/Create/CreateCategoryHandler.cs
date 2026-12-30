@@ -9,7 +9,7 @@ public class CreateCategoryHandler(ICategoryRepository categoryRepsository)
     public async Task<string> Handle(CreateCategoryCommand command, CancellationToken ct)
     {
         // Call Category.Create from categoryCommand
-        var category = Domain.Entities.Category.CreateCategory(command.Name);
+        var category = Domain.Entities.Catalog.Category.CreateCategory(command.Name);
 
         await categoryRepsository.AddAsync(category, ct);
 

@@ -1,6 +1,9 @@
 using WarehouseManagement.Domain.Entities.Authentication;
 
-public interface IJwtTokenGenerator
+namespace WarehouseManagement.Application.Common.Interfaces
 {
-    AccessToken Generate(Account account);
+    public interface IJwtTokenGenerator
+    {
+        AccessToken Generate(Account account);
+    }
 }

@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using WarehouseManagement.Domain.Entities;
+using WarehouseManagement.Domain.Entities.Catalog;
 using WarehouseManagement.Domain.Interfaces;
 using WarehouseManagement.Infrastructure.Persistence;
 

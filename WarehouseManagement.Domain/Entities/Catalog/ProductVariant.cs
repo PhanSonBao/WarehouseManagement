@@ -1,7 +1,7 @@
 using WarehouseManagement.Domain.Exceptions;
 using WarehouseManagement.Domain.Entities;
 
-namespace WarehouseManagement.Domain.Entities;
+namespace WarehouseManagement.Domain.Entities.Catalog;
 
 public class ProductVariant
 {
@@ -16,16 +16,16 @@ public class ProductVariant
     public string? Barcode { get; private set; }
     public string? Sku { get; private set; }
     #endregion
-    
+
     #region Foreign keys
     public Product Product { get; private set; }
     public Unit Unit { get; private set; }
-    
+
     #endregion
-    
+
     // Constructor
     private ProductVariant() { }
-    
+
     // Factory Method
     public static ProductVariant CreateVariant(string name, int productId, string unitId, long costPrice, long salePrice, string? barcode,
         string? sku)
@@ -34,7 +34,7 @@ public class ProductVariant
         {
             throw new DomainException("Name cannot be null");
         }
-        
+
         return new ProductVariant
         {
             PublicId = Guid.NewGuid().ToString(),

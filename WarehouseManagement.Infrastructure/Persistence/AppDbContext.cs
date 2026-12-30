@@ -1,6 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Storage;
 using WarehouseManagement.Domain.Entities;
+using WarehouseManagement.Domain.Entities.Catalog;
 using WarehouseManagement.Domain.Interfaces;
 
 namespace WarehouseManagement.Infrastructure.Persistence;

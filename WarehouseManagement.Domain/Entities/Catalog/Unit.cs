@@ -1,6 +1,6 @@
 using WarehouseManagement.Domain.Exceptions;
 
-namespace WarehouseManagement.Domain.Entities;
+namespace WarehouseManagement.Domain.Entities.Catalog;
 
 public class Unit
 {
@@ -14,10 +14,10 @@ public class Unit
     public ICollection<ProductVariant> Variants { get; private set; } = new List<ProductVariant>();
 
     #endregion
-    
+
     // Constructor
     private Unit() {}
-    
+
     public static Unit CreateUnit(string name, string unitId)
     {
         if (name == null)
@@ -27,7 +27,7 @@ public class Unit
 
         return new Unit()
         {
-            UnitId = unitId, 
+            UnitId = unitId,
             Name = name
         };
     }
@@ -36,7 +36,7 @@ public class Unit
     {
         Name = name;
     }
-    
+
     // Unit
     public void AddVariants(ProductVariant variant)
     {
